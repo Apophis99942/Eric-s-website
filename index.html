@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eric — Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <span class="nav-logo">Eric</span>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <span class="theme-icon">☀︎</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="about">
+    <div class="hero-content">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">Eric</h1>
+      <p class="hero-title">
+        <!-- Edit your title here -->
+        Systems Engineer &amp; Researcher
+      </p>
+      <p class="hero-bio">
+        <!-- Edit your bio here — keep it short, 2-3 sentences -->
+        I build tools and systems at the intersection of model-based systems engineering and software.
+        My work spans MBSE tooling, SysML modelling, and developer tooling.
+        I enjoy turning complex domain knowledge into approachable, well-crafted software.
+      </p>
+      <div class="hero-links">
+        <a class="btn btn-primary" href="#projects">See my work</a>
+        <a class="btn btn-ghost" href="https://github.com/YOUR_GITHUB" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="avatar-ring">
+        <div class="avatar-placeholder">E</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="section-inner">
+      <h2 class="section-title">Projects</h2>
+      <p class="section-subtitle">Things I've built and shipped</p>
+      <div class="cards-grid">
+
+        <!-- ── Project card ─────────────────────────────────── -->
+        <!-- Copy this block to add more projects               -->
+        <article class="card">
+          <div class="card-header">
+            <span class="card-icon">🔧</span>
+            <div class="card-links">
+              <a href="https://github.com/YOUR_GITHUB/tipsse-mbse-vscode-extension" target="_blank" rel="noopener" title="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17 4.7 18 5 18 5c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="card-title">Cameo XMI VSCode Extension</h3>
+          <p class="card-desc">
+            A VSCode extension for reading, validating, and visualizing Cameo Systems Modeler XMI/XML files.
+            Provides live format checking, a GUI tree viewer, and diagnostics — all side-by-side with the editor.
+          </p>
+          <div class="card-tags">
+            <span class="tag">TypeScript</span>
+            <span class="tag">VSCode API</span>
+            <span class="tag">MBSE</span>
+            <span class="tag">SysML</span>
+          </div>
+        </article>
+
+        <!-- ── Project card ─────────────────────────────────── -->
+        <article class="card">
+          <div class="card-header">
+            <span class="card-icon">📐</span>
+            <div class="card-links">
+              <a href="https://github.com/YOUR_GITHUB" target="_blank" rel="noopener" title="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17 4.7 18 5 18 5c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="card-title">Project Title</h3>
+          <p class="card-desc">
+            Short description of what the project does and why it's interesting.
+            What problem does it solve? Who uses it?
+          </p>
+          <div class="card-tags">
+            <span class="tag">Tag 1</span>
+            <span class="tag">Tag 2</span>
+          </div>
+        </article>
+
+        <!-- ── Project card ─────────────────────────────────── -->
+        <article class="card">
+          <div class="card-header">
+            <span class="card-icon">🧪</span>
+            <div class="card-links">
+              <a href="https://github.com/YOUR_GITHUB" target="_blank" rel="noopener" title="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17 4.7 18 5 18 5c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="card-title">Project Title</h3>
+          <p class="card-desc">
+            Short description of what the project does and why it's interesting.
+          </p>
+          <div class="card-tags">
+            <span class="tag">Tag 1</span>
+            <span class="tag">Tag 2</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PUBLICATIONS -->
+  <section class="section section-alt" id="publications">
+    <div class="section-inner">
+      <h2 class="section-title">Publications</h2>
+      <p class="section-subtitle">Research I've authored or co-authored</p>
+      <div class="pubs-list">
+
+        <!-- ── Publication ──────────────────────────────────── -->
+        <!-- Copy this block to add more papers                 -->
+        <article class="pub">
+          <div class="pub-meta">
+            <span class="pub-year">2024</span>
+            <span class="pub-venue">Conference / Journal Name</span>
+          </div>
+          <h3 class="pub-title">
+            <a href="#" target="_blank" rel="noopener">
+              Your Paper Title Goes Here
+            </a>
+          </h3>
+          <p class="pub-authors">
+            Eric, Co-Author A, Co-Author B
+          </p>
+          <p class="pub-abstract">
+            One or two sentences summarising the contribution.
+            What did you prove, build, or discover?
+          </p>
+          <div class="pub-links">
+            <a class="pub-link" href="#" target="_blank" rel="noopener">PDF</a>
+            <a class="pub-link" href="#" target="_blank" rel="noopener">DOI</a>
+          </div>
+        </article>
+
+        <!-- ── Publication ──────────────────────────────────── -->
+        <article class="pub">
+          <div class="pub-meta">
+            <span class="pub-year">2023</span>
+            <span class="pub-venue">Conference / Journal Name</span>
+          </div>
+          <h3 class="pub-title">
+            <a href="#" target="_blank" rel="noopener">
+              Another Paper Title
+            </a>
+          </h3>
+          <p class="pub-authors">
+            Eric, Co-Author A
+          </p>
+          <p class="pub-abstract">
+            One or two sentences summarising the contribution.
+          </p>
+          <div class="pub-links">
+            <a class="pub-link" href="#" target="_blank" rel="noopener">PDF</a>
+            <a class="pub-link" href="#" target="_blank" rel="noopener">DOI</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="section-inner section-center">
+      <h2 class="section-title">Get in touch</h2>
+      <p class="section-subtitle">
+        Whether it's a research question, collaboration idea, or just a hello —
+        feel free to reach out.
+      </p>
+      <div class="contact-links">
+        <a class="btn btn-primary" href="mailto:YOUR_EMAIL@example.com">Email me</a>
+        <a class="btn btn-ghost" href="https://github.com/YOUR_GITHUB" target="_blank" rel="noopener">GitHub</a>
+        <!-- Add LinkedIn, Twitter, etc. as needed -->
+        <!-- <a class="btn btn-ghost" href="https://linkedin.com/in/YOUR_PROFILE" target="_blank" rel="noopener">LinkedIn</a> -->
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© <span id="year"></span> Eric. Built with plain HTML &amp; CSS.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
